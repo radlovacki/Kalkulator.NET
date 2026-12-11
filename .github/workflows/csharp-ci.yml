@@ -20,13 +20,13 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Preuzimanje zavisnosti
-        run: dotnet restore Kalkulator.NET.sln
+        run: dotnet restore Kalkulator.NET.slnx
 
       - name: Kompajliranje projekta
-        run: dotnet build Kalkulator.NET.sln --configuration Release --no-restore
+        run: dotnet build Kalkulator.NET.slnx --configuration Release --no-restore
 
       - name: Pokretanje testova
-        run: dotnet test Kalkulator.NET.sln --configuration Release --no-build
+        run: dotnet test Kalkulator.NET.slnx --configuration Release --no-build
 
       - name: Priprema aplikacije
         run: dotnet publish Kalkulator/Kalkulator.csproj --configuration Release --no-build --output ./publish
